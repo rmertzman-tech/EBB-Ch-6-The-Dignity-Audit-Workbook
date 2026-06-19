@@ -15,110 +15,62 @@
     --green:#2E7D5B; --green-l:#EEF7F1;
   }
   *{box-sizing:border-box;}
-  body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:Georgia,'Times New Roman',serif; line-height:1.55;
-  }
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:Georgia,'Times New Roman',serif; line-height:1.55;}
   .wrap{max-width:880px; margin:0 auto; padding:0 20px 80px;}
-  header.top{
-    background:linear-gradient(135deg,var(--teal-d),var(--teal));
-    color:#fff; padding:38px 20px 30px; margin-bottom:6px;
-  }
-  header.top .eyebrow{
-    font-family:Arial,sans-serif; font-size:12.5px; letter-spacing:.06em;
-    text-transform:uppercase; opacity:.82; margin:0 0 6px;
-  }
+  header.top{background:linear-gradient(135deg,var(--teal-d),var(--teal)); color:#fff; padding:38px 20px 30px; margin-bottom:6px;}
+  header.top .eyebrow{font-family:Arial,sans-serif; font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; opacity:.82; margin:0 0 6px;}
   header.top h1{font-family:Arial,sans-serif; font-size:28px; margin:0 0 8px; font-weight:800;}
   header.top p.sub{font-size:16px; font-style:italic; opacity:.92; margin:0; max-width:640px;}
-  .progress-bar{
-    background:rgba(255,255,255,.18); height:6px; border-radius:4px; margin-top:18px; overflow:hidden;
-  }
+  .progress-bar{background:rgba(255,255,255,.18); height:6px; border-radius:4px; margin-top:18px; overflow:hidden;}
   .progress-fill{height:100%; background:#fff; width:0%; transition:width .4s ease;}
   .progress-label{font-family:Arial,sans-serif; font-size:11.5px; opacity:.85; margin-top:6px;}
 
-  .card{
-    background:#fff; border:1px solid var(--line); border-radius:10px;
-    padding:24px 26px; margin:22px 0;
-  }
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px 26px; margin:22px 0;}
   .card.accent{border-left:5px solid var(--teal);}
   .card.gold{background:var(--gold-l); border-color:#E9D9B8;}
-  .card h2{
-    font-family:Arial,sans-serif; color:var(--teal); font-size:20px; margin:0 0 6px;
-    display:flex; align-items:center; gap:10px;
-  }
-  .stepnum{
-    display:inline-flex; align-items:center; justify-content:center;
-    width:28px; height:28px; border-radius:50%; background:var(--teal); color:#fff;
-    font-family:Arial,sans-serif; font-size:14px; font-weight:700; flex:0 0 auto;
-  }
+  .card.navy-card{background:var(--navy-l); border-color:#C8D5EC;}
+  .card h2{font-family:Arial,sans-serif; color:var(--teal); font-size:20px; margin:0 0 6px; display:flex; align-items:center; gap:10px;}
+  .stepnum{display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:50%; background:var(--teal); color:#fff; font-family:Arial,sans-serif; font-size:14px; font-weight:700; flex:0 0 auto;}
   .card h3{font-family:Arial,sans-serif; color:var(--navy); font-size:15.5px; margin:18px 0 8px;}
   .lede{color:var(--muted); font-size:14.5px; font-style:italic; margin:0 0 16px;}
   .question{font-size:16px; color:var(--ink); margin:0 0 8px;}
 
-  textarea, input[type=text]{
-    width:100%; font-family:Georgia,serif; font-size:15px; color:var(--ink);
-    border:1px solid var(--line); border-radius:7px; padding:11px 13px;
-    background:#fff; resize:vertical;
-  }
+  textarea, input[type=text]{width:100%; font-family:Georgia,serif; font-size:15px; color:var(--ink); border:1px solid var(--line); border-radius:7px; padding:11px 13px; background:#fff; resize:vertical;}
   textarea{min-height:78px;}
   textarea:focus, input:focus{outline:none; border-color:var(--teal); box-shadow:0 0 0 3px var(--teal-l);}
-  label.field-label{
-    display:block; font-family:Arial,sans-serif; font-size:12.5px; font-weight:700;
-    color:var(--navy); text-transform:uppercase; letter-spacing:.03em; margin:14px 0 6px;
-  }
+  label.field-label{display:block; font-family:Arial,sans-serif; font-size:12.5px; font-weight:700; color:var(--navy); text-transform:uppercase; letter-spacing:.03em; margin:14px 0 6px;}
   .help{font-size:13.5px; color:var(--muted); margin:4px 0 0; font-style:italic;}
 
   .choice-row{display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 4px;}
-  .choice-btn{
-    font-family:Arial,sans-serif; font-size:13.5px; padding:9px 15px; border-radius:20px;
-    border:1.5px solid var(--line); background:#fff; cursor:pointer; color:var(--slate);
-    transition:all .15s ease;
-  }
+  .choice-btn{font-family:Arial,sans-serif; font-size:13.5px; padding:9px 15px; border-radius:20px; border:1.5px solid var(--line); background:#fff; cursor:pointer; color:var(--slate); transition:all .15s ease;}
   .choice-btn:hover{border-color:var(--teal); color:var(--teal);}
   .choice-btn.selected{background:var(--teal); border-color:var(--teal); color:#fff; font-weight:700;}
 
   .yesno{display:flex; gap:10px; margin:8px 0;}
-  .yesno button{flex:1; font-family:Arial,sans-serif; font-weight:700; font-size:13.5px;
-    padding:10px; border-radius:7px; border:1.5px solid var(--line); background:#fff; cursor:pointer; color:var(--slate);}
+  .yesno button{flex:1; font-family:Arial,sans-serif; font-weight:700; font-size:13.5px; padding:10px; border-radius:7px; border:1.5px solid var(--line); background:#fff; cursor:pointer; color:var(--slate);}
   .yesno button.sel-yes.selected{background:var(--red-l); border-color:var(--red); color:var(--red);}
   .yesno button.sel-no.selected{background:var(--green-l); border-color:var(--green); color:var(--green);}
 
-  .callout{
-    border-left:4px solid var(--gold); background:var(--gold-l); border-radius:0 7px 7px 0;
-    padding:12px 16px; font-size:14.5px; color:var(--ink); margin:14px 0;
-  }
+  .callout{border-left:4px solid var(--gold); background:var(--gold-l); border-radius:0 7px 7px 0; padding:12px 16px; font-size:14.5px; color:var(--ink); margin:14px 0;}
   .callout.navy{border-left-color:var(--navy); background:var(--navy-l);}
   .callout strong{color:var(--navy);}
 
-  .term{
-    display:inline-block; background:var(--teal-l); color:var(--teal-d); font-family:Arial,sans-serif;
-    font-size:12px; font-weight:700; padding:2px 9px; border-radius:12px; margin-right:6px;
-  }
-
+  .term{display:inline-block; background:var(--teal-l); color:var(--teal-d); font-family:Arial,sans-serif; font-size:12px; font-weight:700; padding:2px 9px; border-radius:12px; margin-right:6px;}
   .divider{border:none; border-top:1px solid var(--line); margin:22px 0;}
 
-  footer.actions{
-    display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:10px;
-  }
-  .btn{
-    font-family:Arial,sans-serif; font-weight:700; font-size:14px; padding:11px 20px;
-    border-radius:8px; border:none; cursor:pointer; transition:transform .1s ease;
-  }
+  footer.actions{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:10px;}
+  .btn{font-family:Arial,sans-serif; font-weight:700; font-size:14px; padding:11px 20px; border-radius:8px; border:none; cursor:pointer; transition:transform .1s ease;}
   .btn:active{transform:scale(.97);}
   .btn-primary{background:var(--teal); color:#fff;}
   .btn-primary:hover{background:var(--teal-d);}
   .btn-secondary{background:#fff; color:var(--navy); border:1.5px solid var(--navy);}
   .btn-ghost{background:transparent; color:var(--muted); border:1px solid var(--line);}
+  .btn-small{font-size:12.5px; padding:7px 13px; border-radius:6px;}
 
-  .save-flash{
-    display:none; font-family:Arial,sans-serif; font-size:12.5px; color:var(--teal);
-    font-weight:700; margin-left:8px;
-  }
+  .save-flash{display:none; font-family:Arial,sans-serif; font-size:12.5px; color:var(--teal); font-weight:700; margin-left:8px;}
 
-  .synthesis-box{
-    background:var(--navy-l); border:1px solid #C8D5EC; border-radius:9px; padding:20px;
-    font-size:15px; white-space:pre-wrap; color:var(--ink); margin-top:10px;
-  }
+  .synthesis-box{background:var(--navy-l); border:1px solid #C8D5EC; border-radius:9px; padding:20px; font-size:15px; white-space:pre-wrap; color:var(--ink); margin-top:10px;}
+  .canvas-preview-box{background:#fff; border:1.5px dashed var(--teal); border-radius:9px; padding:18px; font-size:14.5px; white-space:pre-wrap; color:var(--ink); margin-top:12px; min-height:60px;}
 
   details.privacy{margin:18px 0; font-size:13.5px; color:var(--muted);}
   details.privacy summary{cursor:pointer; font-family:Arial,sans-serif; font-weight:700; color:var(--navy);}
@@ -127,6 +79,11 @@
   .kt{background:var(--teal-l); border-radius:7px; padding:10px 14px;}
   .kt b{color:var(--teal-d); font-family:Arial,sans-serif; font-size:13.5px;}
   .kt span{display:block; font-size:13.5px; color:var(--slate); margin-top:3px;}
+
+  .layer-eyebrow{font-family:Arial,sans-serif; font-size:11.5px; letter-spacing:.05em; text-transform:uppercase; color:var(--teal); font-weight:700; margin:0 0 4px;}
+  .checkbox-row{display:flex; align-items:flex-start; gap:9px; margin:9px 0; font-size:14.5px;}
+  .checkbox-row input{margin-top:3px; width:16px; height:16px; accent-color:var(--teal);}
+  .checkbox-row label{cursor:pointer; color:var(--slate);}
 
   @media (max-width:600px){
     header.top{padding:28px 16px 24px;}
@@ -150,8 +107,8 @@
   <div class="card accent">
     <h2><span class="stepnum">·</span> Before You Begin</h2>
     <p class="question">Chapter 6 asks a different question than Chapters 1–5. Not <em>what structural pattern produced this outcome</em>, but: <strong>what was done to this specific person, in this specific moment</strong> — and was it wrong regardless of what it produced?</p>
-    <p>Bring one real institutional interaction to this workbook — something that happened to you, or that you witnessed happen to someone else. A healthcare visit, a workplace decision, a classroom moment, a customer service interaction, a interaction with law enforcement or a school administration. It does not need to be dramatic. It needs to be specific.</p>
-    <div class="callout"><strong>You control what you disclose.</strong> Write only what you're comfortable putting into Canvas or carrying into your Navigator. You can use a pseudonym for anyone involved. This workbook is not asking you to relitigate the most painful thing that ever happened to you — a workplace email exchange or a doctor's appointment is plenty.</div>
+    <p>Bring one real institutional interaction to this workbook — something that happened to you, or that you witnessed happen to someone else. A healthcare visit, a workplace decision, a classroom moment, a customer service interaction, an interaction with law enforcement or a school administration. It does not need to be dramatic. It needs to be specific.</p>
+    <div class="callout"><strong>You control what you disclose.</strong> Everything below stays in this browser. Later, you will build a separate, shorter Canvas output and choose exactly what goes into it — nothing is copied or exported automatically.</div>
   </div>
 
   <!-- CASE ENTRY -->
@@ -170,7 +127,7 @@
     <h2><span class="stepnum">2</span> The Universal Law Formula</h2>
     <p class="lede">Could you will the principle behind this treatment to become a universal law — one that everyone, in every similar situation, acts on?</p>
     <p class="question">First, name the maxim — the general rule the powerful party was actually acting on (not what they'd claim, but what their actual behavior implies).</p>
-    <textarea id="maxim" placeholder='e.g., "Discount a person\'s account of their own pain when their demographic profile suggests a likely alternative explanation."'></textarea>
+    <textarea id="maxim" placeholder='e.g., "Discount a person&#39;s account of their own pain when their demographic profile suggests a likely alternative explanation."'></textarea>
     <label class="field-label">Could this maxim be willed as a universal law — applied consistently to everyone, including the powerful party themselves?</label>
     <div class="yesno">
       <button type="button" class="sel-yes" data-q="universalizable" data-v="yes">Yes — it holds up universalized</button>
@@ -247,14 +204,42 @@
     <textarea id="mechanismFix" placeholder="e.g., Genuine informed consent would require time to ask questions, plain language, and a real ability to refuse without penalty."></textarea>
   </div>
 
-  <!-- SYNTHESIS -->
+  <!-- PUBLIC REASONING BRIDGE -->
+  <div class="card" id="bridge-card">
+    <h2><span class="stepnum">7</span> Public Reasoning Bridge</h2>
+    <p class="lede">A short bridge from your private case to something you're willing to bring into class discussion — without disclosing the private case itself.</p>
+    <label class="field-label">One public takeaway you're willing to share</label>
+    <textarea id="publicTakeaway" placeholder="A general claim or insight about dignity, duty, or institutions that doesn't require revealing your specific case."></textarea>
+    <label class="field-label">One question you would bring to discussion</label>
+    <textarea id="discussionQuestion" placeholder=""></textarea>
+  </div>
+
+  <!-- LAYER 1: PRIVATE SYNTHESIS -->
   <div class="card gold" id="synthesis-card">
-    <h2><span class="stepnum">✓</span> Synthesis</h2>
-    <p class="lede">This auto-builds from what you've entered above. Read it over, then revise anything that doesn't sound like you.</p>
+    <p class="layer-eyebrow">Layer 1 — Private</p>
+    <h2><span class="stepnum">✓</span> Your Full Synthesis</h2>
+    <p class="lede">This stays here, in your browser, for your own review. It is not what gets copied to Canvas — you'll build that separately below.</p>
     <button class="btn btn-secondary" id="buildSynthesisBtn" type="button">Build My Synthesis</button>
     <div class="synthesis-box" id="synthesisOutput" style="display:none;"></div>
-    <label class="field-label" style="margin-top:16px;">One sentence for your Chapter 6 journal — what does this case make you see about what persons are owed, regardless of consequences?</label>
+    <label class="field-label" style="margin-top:16px;">One sentence for your own reflection — what does this case make you see about what persons are owed, regardless of consequences?</label>
     <textarea id="journalSentence" placeholder=""></textarea>
+  </div>
+
+  <!-- LAYER 2: CANVAS COPY OUTPUT -->
+  <div class="card navy-card" id="canvas-card">
+    <p class="layer-eyebrow">Layer 2 — Canvas Copy</p>
+    <h2><span class="stepnum">✓</span> Build Your Canvas Output</h2>
+    <p class="lede">Choose only what you want to include. Nothing here is selected by default except your reflection sentence — raw case details stay out unless you choose to add them.</p>
+    <div class="checkbox-row"><input type="checkbox" id="incJournal" checked><label for="incJournal">My one-sentence reflection</label></div>
+    <div class="checkbox-row"><input type="checkbox" id="incBridge"><label for="incBridge">My Public Reasoning Bridge (public takeaway + discussion question)</label></div>
+    <div class="checkbox-row"><input type="checkbox" id="incFormulaVerdicts"><label for="incFormulaVerdicts">My Universal Law / Humanity Formula verdicts (yes/no only, no case detail)</label></div>
+    <div class="checkbox-row"><input type="checkbox" id="incCaseRaw"><label for="incCaseRaw">My full case description and details (private — only check this if you are comfortable submitting it)</label></div>
+    <button class="btn btn-secondary btn-small" id="buildCanvasBtn" type="button" style="margin-top:8px;">Preview Canvas Output</button>
+    <div class="canvas-preview-box" id="canvasPreview">Nothing built yet — check a few boxes above and click Preview.</div>
+    <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+      <button class="btn btn-primary btn-small" id="copyCanvasBtn" type="button">Copy This Output</button>
+      <button class="btn btn-ghost btn-small" id="downloadCanvasBtn" type="button">Download This Output</button>
+    </div>
   </div>
 
   <div class="card">
@@ -271,13 +256,11 @@
 
   <details class="privacy">
     <summary>Privacy — how this workbook handles your writing</summary>
-    <p style="margin-top:8px;">Everything you type is saved only in this browser (localStorage) as you work, so a refresh won't lose your progress. Nothing is sent anywhere automatically. Use the export buttons below to copy your work into Canvas, download it as a text file, or download a JSON file that the Navigator app can import as a Chapter 6 workbook record. Clearing your browser data will erase this workbook's local save.</p>
+    <p style="margin-top:8px;">Everything you type is saved only in this browser (localStorage) as you work, so a refresh won't lose your progress. Nothing is sent anywhere automatically. The Canvas Copy output (Layer 2) is built only from what you explicitly select — it is short, student-controlled, and does not include your raw case details unless you check that box yourself. The Navigator JSON export (below) carries your full structured workbook into the Navigator app for cross-chapter continuity; it stays on your device unless you choose to import it there. Clearing your browser data will erase this workbook's local save.</p>
   </details>
 
   <footer class="actions">
-    <button class="btn btn-primary" id="exportTxtBtn">Download as Text</button>
-    <button class="btn btn-secondary" id="copyBtn">Copy for Canvas</button>
-    <button class="btn btn-secondary" id="exportJsonBtn">Export JSON for Navigator</button>
+    <button class="btn btn-primary" id="exportJsonBtn">Export JSON for Navigator</button>
     <button class="btn btn-ghost" id="clearBtn">Clear This Workbook</button>
     <span class="save-flash" id="saveFlash">Saved locally ✓</span>
   </footer>
@@ -290,24 +273,48 @@
 
 <script>
 (function(){
-  const STORAGE_KEY = 'ebb_ch6_dignity_audit_v1';
+  const STORAGE_KEY = 'ebb_ch6_dignity_audit_v2';
   const fields = ['caseDescription','casePowerHolder','caseLessPower','maxim','universalReason',
     'agencyExplain','reversalTest','testimonialDetail','hermeneuticalDetail',
-    'roleDutyName','roleDutyAssess','mechanismFix','journalSentence'];
-  const choiceGroups = {}; // q -> selected value
+    'roleDutyName','roleDutyAssess','mechanismFix','journalSentence',
+    'publicTakeaway','discussionQuestion'];
+  const checkboxes = ['incJournal','incBridge','incFormulaVerdicts','incCaseRaw'];
+  const choiceGroups = {};
+
+  // ---------- shared EBB chapter workbook export helper ----------
+  function buildEbbChapterWorkbookExport(opts){
+    const sourceApp = opts.sourceApp, chapter = opts.chapter, chapterTitle = opts.chapterTitle,
+      chapterSlug = opts.chapterSlug, payload = opts.payload, engagementMetadata = opts.engagementMetadata;
+    const now = new Date().toISOString();
+    return {
+      ebb_export_type: "chapter_workbook",
+      ebbChapterWorkbook: true,
+      schema_version: "EBB-Fall-2026-v1.2",
+      source_app: sourceApp,
+      chapter: String(chapter),
+      chapter_title: chapterTitle,
+      chapter_entry_key: "chapter-" + chapter + "-" + chapterSlug,
+      export_id: sourceApp + "-" + now.replace(/[:.]/g, "-"),
+      created_at: now,
+      updated_at: now,
+      student_control_notice: "This file was generated locally in your browser. Nothing was uploaded or sent automatically.",
+      payload: payload,
+      engagement_metadata: Object.assign({
+        private_content_included: true,
+        student_generated_export: true
+      }, engagementMetadata)
+    };
+  }
 
   function loadState(){
     let saved = {};
     try{ saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }catch(e){ saved = {}; }
-    fields.forEach(id=>{
-      const el = document.getElementById(id);
-      if(el && saved[id]) el.value = saved[id];
-    });
+    fields.forEach(function(id){ const el=document.getElementById(id); if(el && saved[id]) el.value = saved[id]; });
+    checkboxes.forEach(function(id){ const el=document.getElementById(id); if(el && saved[id] !== undefined) el.checked = saved[id]; });
     if(saved.choices){
       Object.assign(choiceGroups, saved.choices);
-      document.querySelectorAll('[data-q]').forEach(btn=>{
-        const q = btn.dataset.q, v = btn.dataset.v;
-        if(choiceGroups[q] === v) btn.classList.add('selected');
+      document.querySelectorAll('[data-q]').forEach(function(btn){
+        if(choiceGroups[btn.dataset.q] === btn.dataset.v) btn.classList.add('selected');
       });
     }
     updateProgress();
@@ -315,14 +322,11 @@
 
   function saveState(){
     const data = {};
-    fields.forEach(id=>{
-      const el = document.getElementById(id);
-      if(el) data[id] = el.value;
-    });
+    fields.forEach(function(id){ const el=document.getElementById(id); if(el) data[id]=el.value; });
+    checkboxes.forEach(function(id){ const el=document.getElementById(id); if(el) data[id]=el.checked; });
     data.choices = choiceGroups;
     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-    flashSave();
-    updateProgress();
+    flashSave(); updateProgress();
   }
 
   let flashTimer;
@@ -330,26 +334,25 @@
     const flash = document.getElementById('saveFlash');
     flash.style.display = 'inline';
     clearTimeout(flashTimer);
-    flashTimer = setTimeout(()=>{ flash.style.display='none'; }, 1400);
+    flashTimer = setTimeout(function(){ flash.style.display='none'; }, 1400);
   }
 
-  // text field auto-save (debounced)
   let saveTimer;
-  fields.forEach(id=>{
+  fields.forEach(function(id){
     const el = document.getElementById(id);
     if(!el) return;
-    el.addEventListener('input', ()=>{
-      clearTimeout(saveTimer);
-      saveTimer = setTimeout(saveState, 500);
-    });
+    el.addEventListener('input', function(){ clearTimeout(saveTimer); saveTimer=setTimeout(saveState,500); });
+  });
+  checkboxes.forEach(function(id){
+    const el = document.getElementById(id);
+    if(el) el.addEventListener('change', saveState);
   });
 
-  // choice buttons (single-select per group within their container)
-  document.querySelectorAll('[data-q]').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
+  document.querySelectorAll('[data-q]').forEach(function(btn){
+    btn.addEventListener('click', function(){
       const q = btn.dataset.q, v = btn.dataset.v;
       const group = btn.closest('.yesno') || btn.closest('.choice-row') || btn.parentElement;
-      group.querySelectorAll('[data-q="'+q+'"]').forEach(b=>b.classList.remove('selected'));
+      group.querySelectorAll('[data-q="'+q+'"]').forEach(function(b){ b.classList.remove('selected'); });
       btn.classList.add('selected');
       choiceGroups[q] = v;
       saveState();
@@ -357,17 +360,11 @@
   });
 
   function updateProgress(){
-    const steps = [
-      ['caseDescription'],
-      ['maxim','universalizable'],
-      ['agencyRole','agencyExplain'],
-      ['testimonial','hermeneutical'],
-      ['roleDutyPresent'],
-      ['mechanismPresent']
-    ];
+    const steps = [['caseDescription'],['maxim','universalizable'],['agencyRole','agencyExplain'],
+      ['testimonial','hermeneutical'],['roleDutyPresent'],['mechanismPresent']];
     let started = 0;
-    steps.forEach(stepFields=>{
-      const hit = stepFields.some(f=>{
+    steps.forEach(function(stepFields){
+      const hit = stepFields.some(function(f){
         const el = document.getElementById(f);
         if(el) return el.value && el.value.trim().length>0;
         return choiceGroups[f] !== undefined;
@@ -380,31 +377,27 @@
 
   function val(id){ const el=document.getElementById(id); return el ? el.value.trim() : ''; }
   function choice(q){ return choiceGroups[q] || ''; }
+  function checked(id){ const el=document.getElementById(id); return el ? el.checked : false; }
 
+  // ---------- Layer 1: full private synthesis ----------
   function buildSynthesisText(){
     const lines = [];
-    lines.push('CHAPTER 6 — THE DIGNITY AUDIT');
+    lines.push('CHAPTER 6 — THE DIGNITY AUDIT (Private Synthesis)');
     lines.push('Ethics Beyond Boundaries · Persons, Duties, and Dignity');
-    lines.push('='.repeat(50));
-    lines.push('');
+    lines.push('='.repeat(50)); lines.push('');
     lines.push('THE CASE');
     lines.push(val('caseDescription') || '(not yet described)');
-    if(val('casePowerHolder') || val('caseLessPower')){
-      lines.push('Power holder: ' + (val('casePowerHolder')||'—') + '  |  Less power: ' + (val('caseLessPower')||'—'));
-    }
-    lines.push('');
-    lines.push('UNIVERSAL LAW FORMULA');
+    if(val('casePowerHolder') || val('caseLessPower')) lines.push('Power holder: ' + (val('casePowerHolder')||'—') + '  |  Less power: ' + (val('caseLessPower')||'—'));
+    lines.push(''); lines.push('UNIVERSAL LAW FORMULA');
     lines.push('Maxim: ' + (val('maxim') || '(not named)'));
     lines.push('Universalizable: ' + (choice('universalizable')==='yes' ? 'Yes' : choice('universalizable')==='no' ? 'No — fails the test' : '(not assessed)'));
     if(val('universalReason')) lines.push('Reasoning: ' + val('universalReason'));
-    lines.push('');
-    lines.push('HUMANITY FORMULA');
+    lines.push(''); lines.push('HUMANITY FORMULA');
     const agencyMap = {point:'Treated as the point of the interaction', obstacle:'Treated as an obstacle to be managed', absent:'Not meaningfully sought at all'};
     lines.push('Agency treatment: ' + (agencyMap[choice('agencyRole')] || '(not assessed)'));
     if(val('agencyExplain')) lines.push('Detail: ' + val('agencyExplain'));
     if(val('reversalTest')) lines.push('Reversal test: ' + val('reversalTest'));
-    lines.push('');
-    lines.push('EPISTEMIC INJUSTICE');
+    lines.push(''); lines.push('EPISTEMIC INJUSTICE');
     lines.push('Testimonial injustice present: ' + (choice('testimonial')==='yes'?'Yes':choice('testimonial')==='no'?'No':'(not assessed)'));
     if(val('testimonialDetail')) lines.push('  Detail: ' + val('testimonialDetail'));
     lines.push('Hermeneutical injustice present: ' + (choice('hermeneutical')==='yes'?'Yes':choice('hermeneutical')==='no'?'No':'(not assessed)'));
@@ -421,73 +414,164 @@
     lines.push('Status: ' + (mechMap[choice('mechanismPresent')] || '(not assessed)'));
     if(val('mechanismFix')) lines.push('What would make it genuine: ' + val('mechanismFix'));
     lines.push('');
-    if(val('journalSentence')){
-      lines.push('JOURNAL REFLECTION');
-      lines.push(val('journalSentence'));
+    if(val('publicTakeaway') || val('discussionQuestion')){
+      lines.push('PUBLIC REASONING BRIDGE');
+      if(val('publicTakeaway')) lines.push('Public takeaway: ' + val('publicTakeaway'));
+      if(val('discussionQuestion')) lines.push('Discussion question: ' + val('discussionQuestion'));
+      lines.push('');
     }
+    if(val('journalSentence')){ lines.push('REFLECTION'); lines.push(val('journalSentence')); }
     return lines.join('\n');
   }
 
-  document.getElementById('buildSynthesisBtn').addEventListener('click', ()=>{
+  document.getElementById('buildSynthesisBtn').addEventListener('click', function(){
     const out = document.getElementById('synthesisOutput');
     out.textContent = buildSynthesisText();
     out.style.display = 'block';
     saveState();
   });
 
-  document.getElementById('exportTxtBtn').addEventListener('click', ()=>{
-    const text = buildSynthesisText();
-    const blob = new Blob([text], {type:'text/plain'});
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'EBB_Ch6_Dignity_Audit.txt';
-    a.click();
+  // ---------- Layer 2: student-controlled Canvas copy ----------
+  function buildCanvasOutput(){
+    const parts = [];
+    parts.push('Chapter 6 — The Dignity Audit');
+    if(checked('incCaseRaw') && val('caseDescription')){
+      parts.push('');
+      parts.push('Case: ' + val('caseDescription'));
+    }
+    if(checked('incFormulaVerdicts')){
+      parts.push('');
+      const uni = choice('universalizable')==='yes' ? 'passes the Universal Law test' : choice('universalizable')==='no' ? 'fails the Universal Law test' : 'not yet assessed for the Universal Law test';
+      const agencyMap = {point:'treated the person\'s agency as the point of the interaction', obstacle:'treated the person\'s agency as an obstacle', absent:'did not meaningfully seek the person\'s agency'};
+      const hum = agencyMap[choice('agencyRole')] || 'not yet assessed for the Humanity Formula';
+      parts.push('This case ' + uni + ' and ' + hum + '.');
+    }
+    if(checked('incBridge') && (val('publicTakeaway') || val('discussionQuestion'))){
+      parts.push('');
+      if(val('publicTakeaway')) parts.push('Takeaway: ' + val('publicTakeaway'));
+      if(val('discussionQuestion')) parts.push('Question for discussion: ' + val('discussionQuestion'));
+    }
+    if(checked('incJournal') && val('journalSentence')){
+      parts.push('');
+      parts.push('Reflection: ' + val('journalSentence'));
+    }
+    if(parts.length === 1){
+      return 'Nothing selected yet — check at least one box above, then preview again.';
+    }
+    return parts.join('\n');
+  }
+
+  document.getElementById('buildCanvasBtn').addEventListener('click', function(){
+    document.getElementById('canvasPreview').textContent = buildCanvasOutput();
+    saveState();
   });
 
-  document.getElementById('copyBtn').addEventListener('click', ()=>{
-    const text = buildSynthesisText();
-    navigator.clipboard.writeText(text).then(()=>{
-      const btn = document.getElementById('copyBtn');
+  document.getElementById('copyCanvasBtn').addEventListener('click', function(){
+    const text = document.getElementById('canvasPreview').textContent;
+    navigator.clipboard.writeText(text).then(function(){
+      const btn = document.getElementById('copyCanvasBtn');
       const orig = btn.textContent;
       btn.textContent = 'Copied ✓';
-      setTimeout(()=>{ btn.textContent = orig; }, 1500);
+      setTimeout(function(){ btn.textContent = orig; }, 1500);
     });
   });
 
-  document.getElementById('exportJsonBtn').addEventListener('click', ()=>{
-    const payload = {
-      ebbChapterWorkbook: true,
-      chapter: 6,
-      chapterTitle: 'Persons, Duties, and Dignity',
-      toolName: 'Dignity Audit Lab',
-      exportedAt: new Date().toISOString(),
-      data: {
-        case: { description: val('caseDescription'), powerHolder: val('casePowerHolder'), lessPower: val('caseLessPower') },
-        universalLawFormula: { maxim: val('maxim'), universalizable: choice('universalizable'), reasoning: val('universalReason') },
-        humanityFormula: { agencyRole: choice('agencyRole'), explanation: val('agencyExplain'), reversalTest: val('reversalTest') },
-        epistemicInjustice: {
-          testimonial: { present: choice('testimonial'), detail: val('testimonialDetail') },
-          hermeneutical: { present: choice('hermeneutical'), detail: val('hermeneuticalDetail') }
-        },
-        roleSpecificDuty: { present: choice('roleDutyPresent'), roleAndDuty: val('roleDutyName'), assessment: val('roleDutyAssess') },
-        institutionalMechanism: { status: choice('mechanismPresent'), whatWouldFixIt: val('mechanismFix') },
-        journalReflection: val('journalSentence')
-      }
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], {type:'application/json'});
+  document.getElementById('downloadCanvasBtn').addEventListener('click', function(){
+    const text = document.getElementById('canvasPreview').textContent;
+    const blob = new Blob([text], {type:'text/plain'});
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'EBB_Ch6_Dignity_Audit.json';
+    a.download = 'EBB_Ch6_Canvas_Output.txt';
     a.click();
   });
 
-  document.getElementById('clearBtn').addEventListener('click', ()=>{
+  // ---------- Layer 3: Navigator JSON (canonical wrapper) ----------
+  document.getElementById('exportJsonBtn').addEventListener('click', function(){
+    const wordCountSources = [val('caseDescription'),val('universalReason'),val('agencyExplain'),
+      val('reversalTest'),val('testimonialDetail'),val('hermeneuticalDetail'),val('roleDutyAssess'),
+      val('mechanismFix'),val('journalSentence'),val('publicTakeaway'),val('discussionQuestion')].join(' ');
+    const estWordCount = wordCountSources.split(/\s+/).filter(Boolean).length;
+
+    const sectionFlags = [
+      !!val('caseDescription'),
+      !!(val('maxim') || choice('universalizable')),
+      !!(choice('agencyRole') || val('agencyExplain')),
+      !!(choice('testimonial') || choice('hermeneutical')),
+      !!choice('roleDutyPresent'),
+      !!choice('mechanismPresent')
+    ];
+    const sectionsStarted = sectionFlags.filter(Boolean).length;
+    const sectionsWithText = [val('caseDescription'),val('universalReason'),val('agencyExplain'),
+      val('testimonialDetail'),val('hermeneuticalDetail'),val('roleDutyAssess'),val('mechanismFix')]
+      .filter(function(v){ return v && v.length>0; }).length;
+
+    const payload = {
+      prf: {},
+      sage: {},
+      fields: [],
+      threads: [],
+      biobond: {},
+      document_capsules: [],
+      reflection_prep: {
+        journal_sentence: val('journalSentence')
+      },
+      chapter_specific: {
+        case: { description: val('caseDescription'), power_holder: val('casePowerHolder'), less_power: val('caseLessPower') },
+        universal_law_formula: { maxim: val('maxim'), universalizable: choice('universalizable'), reasoning: val('universalReason') },
+        humanity_formula: { agency_role: choice('agencyRole'), explanation: val('agencyExplain'), reversal_test: val('reversalTest') },
+        epistemic_injustice: {
+          testimonial: { present: choice('testimonial'), detail: val('testimonialDetail') },
+          hermeneutical: { present: choice('hermeneutical'), detail: val('hermeneuticalDetail') }
+        },
+        role_specific_duty: { present: choice('roleDutyPresent'), role_and_duty: val('roleDutyName'), assessment: val('roleDutyAssess') },
+        institutional_mechanism: { status: choice('mechanismPresent'), what_would_fix_it: val('mechanismFix') }
+      },
+      navigator_fields: {},
+      public_reasoning_bridge: {
+        public_takeaway: val('publicTakeaway'),
+        discussion_question: val('discussionQuestion')
+      },
+      guided_practice: {},
+      critical_thinking: {
+        universalizable: choice('universalizable') || null,
+        agency_role: choice('agencyRole') || null,
+        testimonial_injustice_present: choice('testimonial') || null,
+        hermeneutical_injustice_present: choice('hermeneutical') || null,
+        role_specific_duty_present: choice('roleDutyPresent') || null,
+        institutional_mechanism_status: choice('mechanismPresent') || null
+      },
+      mccts: {}
+    };
+
+    const exportObj = buildEbbChapterWorkbookExport({
+      sourceApp: 'C6-DIGAUDIT',
+      chapter: 6,
+      chapterTitle: 'Chapter 6 — Persons, Duties, and Dignity',
+      chapterSlug: 'dignity-audit',
+      payload: payload,
+      engagementMetadata: {
+        sections_started: sectionsStarted,
+        sections_with_text: sectionsWithText,
+        estimated_word_count: estWordCount
+      }
+    });
+
+    const blob = new Blob([JSON.stringify(exportObj, null, 2)], {type:'application/json'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'EBB_Ch6_Dignity_Audit_Navigator_Import.json';
+    a.click();
+  });
+
+  document.getElementById('clearBtn').addEventListener('click', function(){
     if(!confirm('Clear all your work in this workbook? This cannot be undone.')) return;
     localStorage.removeItem(STORAGE_KEY);
-    fields.forEach(id=>{ const el=document.getElementById(id); if(el) el.value=''; });
-    document.querySelectorAll('[data-q]').forEach(b=>b.classList.remove('selected'));
-    Object.keys(choiceGroups).forEach(k=>delete choiceGroups[k]);
+    fields.forEach(function(id){ const el=document.getElementById(id); if(el) el.value=''; });
+    checkboxes.forEach(function(id){ const el=document.getElementById(id); if(el) el.checked = (id==='incJournal'); });
+    document.querySelectorAll('[data-q]').forEach(function(b){ b.classList.remove('selected'); });
+    Object.keys(choiceGroups).forEach(function(k){ delete choiceGroups[k]; });
     document.getElementById('synthesisOutput').style.display='none';
+    document.getElementById('canvasPreview').textContent = 'Nothing built yet — check a few boxes above and click Preview.';
     updateProgress();
   });
 
